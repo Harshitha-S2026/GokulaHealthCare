@@ -101,5 +101,46 @@ The application follows a modular Android architecture:
 
 ## 1️⃣ Clone the Repository
 
+# GokulaHealthCare
+
+## Problem Statement
+Managing cattle healthcare and dairy-related activities manually is difficult for farmers. Important records such as milk yield, vaccination schedules, and cow registrations can be hard to maintain properly. This project provides a digital solution to manage cattle healthcare and dairy farm activities efficiently.
+
+---
+
+## Objectives
+- To simplify cattle healthcare management
+- To maintain cow registration records digitally
+- To track milk yield and milk calculations
+- To provide vaccination reminders and alerts
+- To help farmers manage dairy activities effectively
+
+---
+
+## Features
+- Farmer Registration
+- Cow Registration
+- Milk Yield Tracking
+- Milk Calculation
+- Vaccination Alerts
+- Dashboard Management
+
+---
+
+## Tech Stack
+- Kotlin
+- Android Studio
+- Firebase / SQLite (if used)
+- XML Layouts
+
+---
+
+## Installation & Setup
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/Harshitha-S2026/GokulaHealthCare.git
+
 ```bash
 git clone https://github.com/your-username/gokula-health.git
