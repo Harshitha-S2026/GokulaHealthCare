@@ -101,5 +101,35 @@ The application follows a modular Android architecture:
 
 ## 1️⃣ Clone the Repository
 
+## Screenshots
+
+## Screenshots
+
+### Dashboard
+![Dashboard](Screenshots/Dashboard.png)
+
+### Login Page
+![Login Page](Screenshots/login%20page.png)
+
+### Main Dashboard
+![Main Dashboard](Screenshots/main%20dashboard.png)
+
+### Milk Calculation
+![Milk Calculation](Screenshots/milk%20calculation.png)
+
+### Vaccination Alert
+![Vaccination Alert](Screenshots/vaccination%20alert.png)
+
+### Milk Yield
+![Milk Yield](Screenshots/milk%20yield.png)
+
+### Cow Registration
+![Cow Registration](Screenshots/cow%20registration.png)
+
+### Farmer Registration
+![Farmer Registration](Screenshots/farmer%20registration.png)
+
+
+
 ```bash
 git clone https://github.com/your-username/gokula-health.git
