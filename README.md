@@ -96,7 +96,38 @@ The application follows a modular Android architecture:
 | Mobile Device | Android Smartphone |
 
 ---
+---
 
+<h2>📸 Screenshots</h2>
+
+<h3>Dashboard Screen</h3>
+<img src="Screenshots/Dashboard.png" width="250"/>
+
+<h3>Cow registration</h3>
+<img src="Screenshots/cow registrartion.png" width="250"/>
+
+<h3>Cow registration</h3>
+<img src="Screenshots/cow registration.png" width="250"/>
+
+<h3>Farmer registration</h3>
+<img src="Screenshots/farmer registration.png" width="250"/>
+
+<h3>Login Page</h3>
+<img src="Screenshots/login page.png" width="250"/>
+
+<h3>Main Dashboard </h3>
+<img src="Screenshots/main dashboard.png" width="250"/>
+
+<h3>Milk Calculation</h3>
+<img src="Screenshots/milk calculation.png" width="250"/>
+
+<h3>Milk Yield</h3>
+<img src="Screenshots/milk yield.png" width="250"/>
+
+<h3>Vaccination alert</h3>
+<img src="Screenshots/vaccination alert.png" width="250"/>
+
+---
 # 🚀 Installation
 
 ## 1️⃣ Clone the Repository
@@ -141,6 +172,53 @@ Managing cattle healthcare and dairy-related activities manually is difficult fo
 
 ```bash
 git clone https://github.com/Harshitha-S2026/GokulaHealthCare.git
+```
+## Open in Android Studio
 
-```bash
-git clone https://github.com/your-username/gokula-health.git
+1. Open Android Studio
+2. Select **Open Existing Project**
+3. Choose the project folder
+4. Sync Gradle files
+5. Run the application
+
+---
+
+# ▶️ Running the App
+
+- Connect Android device or emulator
+- Click **Run ▶**
+- Launch the application
+
+---
+
+# ✅ Requirements
+
+- Android Studio Hedgehog or above
+- Android SDK 24+
+- Kotlin support enabled
+- Gradle installed
+
+---
+
+# 👩‍💻 Developed By
+
+**Harshitha S**  
+Final Year Computer Science Cyber Security Engineering Student  <br>
+VTU Internship 2026 <br>
+ACS College of Engineering  <br>
+
+---
+
+# 📄 License
+
+This project is developed for educational and internship purposes under the VTU Internship Programme.
+
+---
+
+# ⭐ Acknowledgements
+
+- VTU Internship Programme
+- MindMatrix.io
+- Android Developers Documentation
+- Kotlin Documentation
+- Open-source Android community
